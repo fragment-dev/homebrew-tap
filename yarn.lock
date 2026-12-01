@@ -1133,7 +1133,7 @@ __metadata:
     esbuild-runner: ^2.2.2
     handlebars: ^4.7.9
     octokit: ^3.2.2
-    tmp: ^0.2.6
+    tmp: ^0.2.7
     typescript: ^4.8.4
   languageName: unknown
   linkType: soft

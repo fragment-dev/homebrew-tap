@@ -16,16 +16,17 @@ class FragmentCliBeta < Formula
     sha256 "90f2724f26f0677fe935b4c0291cce23b743762a9b8ef756aa75957630ec0667"
   end
   version "8870.0.0"
+  revision 1
   license "MIT"
-  depends_on "node@20"
+  depends_on "node@24"
 
   def install
     inreplace "bin/fragment", /^CLIENT_HOME=/, "export FRAGMENT_CLIENT_HOME=#{lib/"client"}\nCLIENT_HOME="
     libexec.install Dir["*"]
     # The tarball ships without a Node runtime; point the launcher's
-    # $DIR/node lookup at Homebrew's keg-only node@20.
+    # $DIR/node lookup at Homebrew's keg-only node@24.
     rm_f libexec/"bin/node"
-    (libexec/"bin").install_symlink Formula["node@20"].opt_bin/"node" => "node"
+    (libexec/"bin").install_symlink Formula["node@24"].opt_bin/"node" => "node"
     bin.install_symlink libexec/"bin/fragment"
   end
 

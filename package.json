@@ -10,14 +10,14 @@
   },
   "dependencies": {
     "@caporal/core": "^2.0.7",
-    "handlebars": "^4.7.9",
+    "handlebars": "^4.7.10",
     "octokit": "^3.2.2",
     "tmp": "^0.2.7"
   },
   "packageManager": "yarn@3.2.1",
   "resolutions": {
     "brace-expansion": "1.1.21",
-    "lodash": "4.17.23",
+    "lodash": "4.18.1",
     "tmp": "0.2.7"
   },
   "devDependencies": {
